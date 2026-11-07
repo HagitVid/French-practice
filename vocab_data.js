@@ -5822,6 +5822,68 @@ const VOCAB_DATA = {
         "en": "No, I have no regrets."
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_13.txt": [
+      {
+        "fr": "Une banlieue",
+        "en": "A suburb"
+      },
+      {
+        "fr": "Un chemin de terre",
+        "en": "A dirt road"
+      },
+      {
+        "fr": "Une cheminée",
+        "en": "A chimney, a fireplace"
+      },
+      {
+        "fr": "Un lampadaire",
+        "en": "A street lamp"
+      },
+      {
+        "fr": "Des services de santé",
+        "en": "Health services"
+      },
+      {
+        "fr": "Des transports en commun",
+        "en": "Public transportation"
+      },
+      {
+        "fr": "Entretenue",
+        "en": "Maintained (מטופל, מתוחזק)"
+      },
+      {
+        "fr": "Négligé",
+        "en": "Neglected (מוזנח)"
+      },
+      {
+        "fr": "Rural",
+        "en": "כפרי"
+      },
+      {
+        "fr": "Urbain",
+        "en": "אורבני, עירוני"
+      },
+      {
+        "fr": "Hélas",
+        "en": "Unfortunately (למרבה הצער, אבוי)"
+      },
+      {
+        "fr": "Il faut aller à la ville.",
+        "en": "We need to go to the city."
+      },
+      {
+        "fr": "Il fallait aller à la ville.",
+        "en": "We had to go to the city."
+      },
+      {
+        "fr": "Avant, il n’y avait rien dans ce village, c’était vide, mort.",
+        "en": "Before, there was nothing in this village, it was empty, dead."
+      },
+      {
+        "fr": "La vie urbaine a des avantages comme la vie rurale.",
+        "en": "Urban life has advantages like rural life."
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
