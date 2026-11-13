@@ -5884,6 +5884,136 @@ const VOCAB_DATA = {
         "en": "Urban life has advantages like rural life."
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_14.txt": [
+      {
+        "fr": "Une femme de ménage",
+        "en": "A cleaning lady"
+      },
+      {
+        "fr": "Les tâches ménagères",
+        "en": "מטלות הבית"
+      },
+      {
+        "fr": "Désordre",
+        "en": "Disorder, mess"
+      },
+      {
+        "fr": "Bazar",
+        "en": "Mess, junk"
+      },
+      {
+        "fr": "Un robot aspirateur",
+        "en": "A robot vacuum cleaner"
+      },
+      {
+        "fr": "Une serpillère",
+        "en": "A mop (מגב, סמרטוט, סחבה)"
+      },
+      {
+        "fr": "Des draps",
+        "en": "סדינים, מצעים"
+      },
+      {
+        "fr": "Un oreiller",
+        "en": "כרית"
+      },
+      {
+        "fr": "Un tapis",
+        "en": "A rug, a carpet"
+      },
+      {
+        "fr": "Une aventure",
+        "en": "חוויה"
+      },
+      {
+        "fr": "Une mésaventure",
+        "en": "חוויה שלילית"
+      },
+      {
+        "fr": "Un radical",
+        "en": "שורש"
+      },
+      {
+        "fr": "Faire le ménage",
+        "en": "To do the housework"
+      },
+      {
+        "fr": "Faire la vaisselle",
+        "en": "To do the dishes"
+      },
+      {
+        "fr": "Faire les fenêtres / Nettoyer les fenêtres",
+        "en": "To clean the windows"
+      },
+      {
+        "fr": "Faire le lit / Changer les draps",
+        "en": "To make the bed / To change the sheets"
+      },
+      {
+        "fr": "Faire la lessive",
+        "en": "To do the laundry"
+      },
+      {
+        "fr": "Faire le repassage",
+        "en": "To iron"
+      },
+      {
+        "fr": "Passer l'aspirateur",
+        "en": "To vacuum"
+      },
+      {
+        "fr": "Laver le sol",
+        "en": "To wash the floor"
+      },
+      {
+        "fr": "Mettre la table",
+        "en": "לערוך את השולחן לארוחה יומיומית"
+      },
+      {
+        "fr": "Dresser la table",
+        "en": "לערוך את השולחן לארוחה חגיגית"
+      },
+      {
+        "fr": "Débarrasser la table",
+        "en": "לפנות את השולחן)"
+      },
+      {
+        "fr": "Ranger",
+        "en": "To tidy (לסדר)"
+      },
+      {
+        "fr": "Avoir un fou rire",
+        "en": "לצחוק צחוק פרוע"
+      },
+      {
+        "fr": "Gagner sa vie",
+        "en": "To earn a living (להתפרנס)"
+      },
+      {
+        "fr": "Se deplacer",
+        "en": "To get around (להתנייד)"
+      },
+      {
+        "fr": "Impeccable",
+        "en": "נקי, ללא דופי, מושלם"
+      },
+      {
+        "fr": "Mouillé",
+        "en": "Wet"
+      },
+      {
+        "fr": "Quel désordre! / Quel bazar!",
+        "en": "What a mess!"
+      },
+      {
+        "fr": "Il range sa chambre.",
+        "en": "He tidies up his room."
+      },
+      {
+        "fr": "Il a lavé / nettoyé le sol avec une serpillière.",
+        "en": "He washed / cleaned the floor with a mop."
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
