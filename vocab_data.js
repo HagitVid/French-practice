@@ -6014,6 +6014,96 @@ const VOCAB_DATA = {
         "en": "He washed / cleaned the floor with a mop."
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_15.txt": [
+      {
+        "fr": "Le cours / les cours",
+        "en": "Course(s), class(es), lesson(s)"
+      },
+      {
+        "fr": "Faire les courses",
+        "en": "To go shopping"
+      },
+      {
+        "fr": "Une course",
+        "en": "A race"
+      },
+      {
+        "fr": "Un droguerie",
+        "en": "Un magasin qui vend des produits de nettoyage"
+      },
+      {
+        "fr": "Des produits de nettoyage",
+        "en": "Cleaning products"
+      },
+      {
+        "fr": "Une tâche domestique",
+        "en": "A domestic task"
+      },
+      {
+        "fr": "Cuire",
+        "en": "To cuire"
+      },
+      {
+        "fr": "Dire des potins",
+        "en": "To gossip"
+      },
+      {
+        "fr": "Ranger le linge",
+        "en": "To put away the laundry"
+      },
+      {
+        "fr": "Rapporter",
+        "en": "To bring back"
+      },
+      {
+        "fr": "Se dérouler",
+        "en": "To take place (להתרחש)"
+      },
+      {
+        "fr": "Moi aussi",
+        "en": "Me too"
+      },
+      {
+        "fr": "Moi non plus",
+        "en": "Me neither"
+      },
+      {
+        "fr": "Vous avez déjà mangé des escargots?",
+        "en": "Have you ever eaten snails?"
+      },
+      {
+        "fr": "Oui, j’ai déjà mangé des escargots.",
+        "en": "Yes, I have eaten snails before."
+      },
+      {
+        "fr": "Non, je n’ai pas encore mangé d'escargots.",
+        "en": "No, I haven't eaten any snails yet."
+      },
+      {
+        "fr": "Non, je n’ai jamais mangé d'escargots.",
+        "en": "No, I have never eaten snails."
+      },
+      {
+        "fr": "Quel temps fait-il?",
+        "en": "What’s the weather like?"
+      },
+      {
+        "fr": "Je vais rapporter des cadeaux pour mes petits-enfants.",
+        "en": "I'm going to bring back some gifts for my grandchildren."
+      },
+      {
+        "fr": "En général, après les cours, je faisais les courses.",
+        "en": "Generally, after classes, I used to go shopping."
+      },
+      {
+        "fr": "Ce n'est pas une habitude, c'est un changement.",
+        "en": "This is not a habit, it is a change."
+      },
+      {
+        "fr": "Il an mis un plat au four.",
+        "en": "He put a dish in the oven."
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
