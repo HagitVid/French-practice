@@ -6041,7 +6041,7 @@ const VOCAB_DATA = {
       },
       {
         "fr": "Cuire",
-        "en": "To cuire"
+        "en": "To cook"
       },
       {
         "fr": "Dire des potins",
@@ -6100,7 +6100,7 @@ const VOCAB_DATA = {
         "en": "This is not a habit, it is a change."
       },
       {
-        "fr": "Il an mis un plat au four.",
+        "fr": "Il a mis un plat au four.",
         "en": "He put a dish in the oven."
       }
     ],
