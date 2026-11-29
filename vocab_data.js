@@ -6104,6 +6104,84 @@ const VOCAB_DATA = {
         "en": "He put a dish in the oven."
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_16.txt": [
+      {
+        "fr": "Le boulot",
+        "en": "Le travail"
+      },
+      {
+        "fr": "Un courriel",
+        "en": "An email"
+      },
+      {
+        "fr": "Un ordinateur portable",
+        "en": "A laptop"
+      },
+      {
+        "fr": "Un tas",
+        "en": "A heap"
+      },
+      {
+        "fr": "Un réveil",
+        "en": "An alarm clock"
+      },
+      {
+        "fr": "Laisser",
+        "en": "To leave, to let"
+      },
+      {
+        "fr": "Se dépêcher",
+        "en": "To hurry (להזדרז)"
+      },
+      {
+        "fr": "Débordé",
+        "en": "Very busy (עסוק מאוד)"
+      },
+      {
+        "fr": "Maladroit",
+        "en": "Clumsy"
+      },
+      {
+        "fr": "Ordonné",
+        "en": "Organized"
+      },
+      {
+        "fr": "Désordonné",
+        "en": "Messy"
+      },
+      {
+        "fr": "Tête en l'air",
+        "en": "מפוזר, ראש בעננים"
+      },
+      {
+        "fr": "Décidément",
+        "en": "Vraiment, obviously, truly"
+      },
+      {
+        "fr": "Des tas de",
+        "en": "Lots of, heaps of"
+      },
+      {
+        "fr": "Sauvé par le gong",
+        "en": "Saved by the Bell"
+      },
+      {
+        "fr": "Elle était débordée",
+        "en": "היא היתה עסוקה עד מעל הראש"
+      },
+      {
+        "fr": "J'ai reçu des tas de mails auxquels j'ai dû répondre.",
+        "en": "I received loads of emails that I had to answer."
+      },
+      {
+        "fr": "J'ai repris le boulot.",
+        "en": "I've gone back to work."
+      },
+      {
+        "fr": "Je suis tellement tête en l'air.",
+        "en": "אני כל כך מפוזרת."
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
