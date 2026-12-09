@@ -6182,6 +6182,164 @@ const VOCAB_DATA = {
         "en": "אני כל כך מפוזרת."
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_17.txt": [
+      {
+        "fr": "Un dessert",
+        "en": "מנה אחרונה"
+      },
+      {
+        "fr": "Un désert",
+        "en": "מדבר"
+      },
+      {
+        "fr": "Un incendie, un feu",
+        "en": "Fire"
+      },
+      {
+        "fr": "La sonnerie",
+        "en": "La cloche de l’école"
+      },
+      {
+        "fr": "Un accueil",
+        "en": "קבלת פנים"
+      },
+      {
+        "fr": "Une agence immobilière",
+        "en": "A real estate agency"
+      },
+      {
+        "fr": "Le propriétaire",
+        "en": "The owner"
+      },
+      {
+        "fr": "Le locataire",
+        "en": "The tenant (השוכר)"
+      },
+      {
+        "fr": "Un loyer",
+        "en": "שכר דירה"
+      },
+      {
+        "fr": "Un logement",
+        "en": "דיור"
+      },
+      {
+        "fr": "Un bâtiment",
+        "en": "בניין, מבנה"
+      },
+      {
+        "fr": "Un immeuble",
+        "en": "בניין מגורים"
+      },
+      {
+        "fr": "Un studio",
+        "en": "דירת חדר"
+      },
+      {
+        "fr": "Une pièce",
+        "en": "A room"
+      },
+      {
+        "fr": "Une chambre",
+        "en": "A bedroom"
+      },
+      {
+        "fr": "Une entrée",
+        "en": "An entry (כניסה)"
+      },
+      {
+        "fr": "Une salle de séjour / Un salon",
+        "en": "A living room"
+      },
+      {
+        "fr": "Une salle de bains",
+        "en": "A bathroom"
+      },
+      {
+        "fr": "Des toilettes",
+        "en": "Toilets"
+      },
+      {
+        "fr": "Un balcon",
+        "en": "A balcony"
+      },
+      {
+        "fr": "Une baignoire",
+        "en": "A bathtub"
+      },
+      {
+        "fr": "Un rideau / des rideaux",
+        "en": "וילון / וילונות"
+      },
+      {
+        "fr": "Des travaux",
+        "en": "עבודות שיפוץ"
+      },
+      {
+        "fr": "Une place",
+        "en": "A square (כיכר)"
+      },
+      {
+        "fr": "Un lieu",
+        "en": "A place"
+      },
+      {
+        "fr": "Louer",
+        "en": "To rent (לשכור, להשכיר)"
+      },
+      {
+        "fr": "Accueillant",
+        "en": "מסביר פנים, נעים, ידידותי"
+      },
+      {
+        "fr": "Immense",
+        "en": "עָצוּם"
+      },
+      {
+        "fr": "Miniscule",
+        "en": "זעיר"
+      },
+      {
+        "fr": "Lumineux",
+        "en": "מואר, בהיר"
+      },
+      {
+        "fr": "Clair",
+        "en": "בהיר"
+      },
+      {
+        "fr": "Sombre",
+        "en": "כהה, חשוך"
+      },
+      {
+        "fr": "Calme",
+        "en": "רגוע, שקט"
+      },
+      {
+        "fr": "Bruyant",
+        "en": "רועש"
+      },
+      {
+        "fr": "Je suis propriétaire.",
+        "en": "I am the owner."
+      },
+      {
+        "fr": "Je loue un appartement à un jeune couple.",
+        "en": "I rent an apartment to a young couple."
+      },
+      {
+        "fr": "Je loue ma maison depuis 2 ans et je paye un loyer de 500 euros par mois.",
+        "en": "I have been renting my house for 2 years and I pay a rent of 500 euros per month."
+      },
+      {
+        "fr": "Il donne sur un jardin.",
+        "en": "It overlooks a garden. (הוא משקיף על גינה.)"
+      },
+      {
+        "fr": "J'aimerais bien",
+        "en": "I wish… (הייתי רוצה...)"
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
