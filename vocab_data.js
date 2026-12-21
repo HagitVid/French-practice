@@ -6340,6 +6340,136 @@ const VOCAB_DATA = {
         "en": "I wish… (הייתי רוצה...)"
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_18.txt": [
+      {
+        "fr": "un espace",
+        "en": "חלל, מרחב"
+      },
+      {
+        "fr": "Une brocante",
+        "en": "A flea market"
+      },
+      {
+        "fr": "Un marché aux puces",
+        "en": "A flea market"
+      },
+      {
+        "fr": "Un objet de seconde main",
+        "en": "A second-hand item"
+      },
+      {
+        "fr": "Un objet d’occasion",
+        "en": "A used item"
+      },
+      {
+        "fr": "Des vêtements de seconde main / Des vêtements d’occasion",
+        "en": "בגדים יד שנייה"
+      },
+      {
+        "fr": "Une horloge",
+        "en": "אורלוגין, שעון קיר"
+      },
+      {
+        "fr": "Une montre",
+        "en": "A watch"
+      },
+      {
+        "fr": "Un réveil",
+        "en": "An alarm clock"
+      },
+      {
+        "fr": "Un poignet",
+        "en": "A wrist"
+      },
+      {
+        "fr": "Un juke box",
+        "en": "A juke box"
+      },
+      {
+        "fr": "Une table basse",
+        "en": "A coffee table"
+      },
+      {
+        "fr": "Repartir de zéro",
+        "en": "To start from scratch"
+      },
+      {
+        "fr": "Accueillant",
+        "en": "מכניס אורחים, מסביר פנים, ידידותי"
+      },
+      {
+        "fr": "Impersonnel",
+        "en": "מנוכר, חסר אופי"
+      },
+      {
+        "fr": "Négligé",
+        "en": "מוזנח"
+      },
+      {
+        "fr": "Spacieux",
+        "en": "מְרוּוָח"
+      },
+      {
+        "fr": "Nouveau",
+        "en": "New to me"
+      },
+      {
+        "fr": "Neuf",
+        "en": "Brand new"
+      },
+      {
+        "fr": "Bien",
+        "en": "Beaucoup / très"
+      },
+      {
+        "fr": "Quelquefois",
+        "en": "Sometimes"
+      },
+      {
+        "fr": "Il parait que...",
+        "en": "אומרים ש..."
+      },
+      {
+        "fr": "On dit que",
+        "en": "אומרים ש..."
+      },
+      {
+        "fr": "Il semble que...",
+        "en": "נראה ש..."
+      },
+      {
+        "fr": "On dirait que...",
+        "en": "נראה ש..."
+      },
+      {
+        "fr": "On doit repartir de zéro.",
+        "en": "We have to start from scratch."
+      },
+      {
+        "fr": "Cet appartement n’est pas accueillant.",
+        "en": "This apartment is not welcoming."
+      },
+      {
+        "fr": "Il paraît que le voisin a un nouveau chien.",
+        "en": "אומרים שלשכן יש כלב חדש."
+      },
+      {
+        "fr": "Il paraît que tu vas déménager.",
+        "en": "אומרים שאתה עובר דירה."
+      },
+      {
+        "fr": "Le dîner était bien bon",
+        "en": "The dinner was very good."
+      },
+      {
+        "fr": "J’ai acheté une nouvelle voiture.",
+        "en": "I bought a new car. (New to me)"
+      },
+      {
+        "fr": "J’ai acheté une voiture neuve.",
+        "en": "I bought a brand-new car."
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
