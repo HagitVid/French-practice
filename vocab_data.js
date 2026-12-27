@@ -6470,6 +6470,84 @@ const VOCAB_DATA = {
         "en": "I bought a brand-new car."
       }
     ],
+    "Justine_Lessons/Jusine_Lesson_19.txt": [
+      {
+        "fr": "Un dossier",
+        "en": "A file, a case, a project"
+      },
+      {
+        "fr": "Des ragots / des potins",
+        "en": "Gossip"
+      },
+      {
+        "fr": "Premier minister",
+        "en": "Prime Minister"
+      },
+      {
+        "fr": "Dire des ragots / Dire des potins",
+        "en": "To gossip"
+      },
+      {
+        "fr": "Parler dans le dos de quelqu'un",
+        "en": "To talk behind someone's back"
+      },
+      {
+        "fr": "Éviter",
+        "en": "To avoid"
+      },
+      {
+        "fr": "Faire confiance à quelqu'un",
+        "en": "To trust someone"
+      },
+      {
+        "fr": "Résister",
+        "en": "To resist"
+      },
+      {
+        "fr": "Charmant / avoir du charme / charismatique",
+        "en": "Charming / to have charm / charismatic"
+      },
+      {
+        "fr": "Croustillant",
+        "en": "Crunchy (עסיסי, פריף)"
+      },
+      {
+        "fr": "Désagréable",
+        "en": "Unpleasant (לא נעים, לא נחמד)"
+      },
+      {
+        "fr": "Méchant",
+        "en": "Bad, mean"
+      },
+      {
+        "fr": "Assez",
+        "en": "Quite, enough"
+      },
+      {
+        "fr": "Franchement",
+        "en": "Honnêtement / vraiment"
+      },
+      {
+        "fr": "Il est fermé / Il n'est pas communicatif.",
+        "en": "He is reserved / He is not communicative."
+      },
+      {
+        "fr": "Il est ouvert / Il est sociable.",
+        "en": "He is open / He is sociable."
+      },
+      {
+        "fr": "Je travaille sur un dossier difficile.",
+        "en": "I am working on a difficult case."
+      },
+      {
+        "fr": "J’ai une nouvelle croustillante à te dire.",
+        "en": "I have some juicy news to tell you."
+      },
+      {
+        "fr": "Franchement, il est assez difficile.",
+        "en": "Honestly, it’s quite difficult."
+      }
+    ],
     "Justine_Lessons/Jusine_Lesson_2.txt": [
       {
         "fr": "Une piscine municipale",
